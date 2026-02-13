@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Happy Valentine's Day</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- PASSWORD SCREEN -->
+    <div id="lockScreen">
+        <h1>💖 For Sahira Only 💖</h1>
+        <p>Enter our secret password</p>
+        <input type="password" id="passwordInput" placeholder="Password">
+        <br><br>
+        <button onclick="unlock()">Unlock 💝</button>
+        <p id="error">Wrong password 😢</p>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="mainContent" style="display:none;">
+
+        <audio id="bgMusic" loop>
+            <source src="music.mp3" type="audio/mpeg">
+        </audio>
+
+        <h1>Happy Valentine’s Day Jaan 💖</h1>
+        <h2 class="glow">Ikram ❤️ Sahira</h2>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#photos">Photos</a> |
+            <a href="#love">Love</a> |
+            <a href="#drive">Memories</a>
+        </nav>
+
+        <section id="about">
+            <h3>About</h3>
+            <p>Happy Valentine’s Day Jaan 💕 You are my forever.</p>
+        </section>
+
+        <section id="photos">
+            <h3>Promise</h3>
+            <p>I will never leave you jaan I prmz ❤️</p>
+        </section>
+
+        <section id="love">
+    <h3>Love</h3>
+    <p>
+        I didn’t just fall in love with you,  
+        I chose you.  
+        Every day.  
+        Forever ❤️
+    </p>
+</section>
+
+
+        <section id="drive">
+            <h3>Memories</h3>
+            <a href="#" target="https://drive.google.com/drive/folders/1-9k4AuZLHryJeO24hXX6jtVJ_PFnk4Pb">Google Drive Link</a>
+        </section>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>

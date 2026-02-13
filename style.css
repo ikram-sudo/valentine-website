@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #ffd6e0;
+    text-align: center;
+}
+
+/* LOCK SCREEN */
+#lockScreen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#lockScreen h1 {
+    font-family: 'Pacifico', cursive;
+    color: #b3005e;
+}
+
+#lockScreen input {
+    padding: 10px;
+    font-size: 16px;
+}
+
+#lockScreen button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #ff4d88;
+    color: white;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+    display: none;
+}
+
+/* MAIN CONTENT */
+h1 {
+    font-family: 'Pacifico', cursive;
+    color: #b3005e;
+}
+
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    max-width: 600px;
+    border-radius: 15px;
+}
+/* FLOATING HEARTS */
+.heart {
+    position: fixed;
+    bottom: -20px;
+    color: #ff4d88;
+    animation: floatUp 6s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-110vh);
+        opacity: 0;
+    }
+}
+.glow {
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 5px #ff4d88;
+    }
+    to {
+        text-shadow: 0 0 20px #ff1a75;
+    }
+}
+#mainContent {
+    animation: fadeIn 1.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
